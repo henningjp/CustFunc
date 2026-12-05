@@ -314,35 +314,35 @@
     <local_name>if97_hmax</local_name>
     <params>s</params>
     <category>IF97 (Water Properties)</category>
-    <description>Obtains Enthalpy, h [J/kg], values along the Pmax and Tmax boundaries as a function of Entropy, s [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+    <description>Obtains Enthalpy, h [kJ/kg], values along the Pmax and Tmax boundaries as a function of Entropy, s [kJ/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
     <name>hmin</name>
     <local_name>if97_hmin</local_name>
     <params>s</params>
     <category>IF97 (Water Properties)</category>
-    <description>Obtains Enthalpy, h [J/kg], values along the Pmin Boundary as a function of Entropy, s [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+    <description>Obtains Enthalpy, h [kJ/kg], values along the Pmin Boundary as a function of Entropy, s [kJ/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
     <name>hsats</name>
     <local_name>if97_hsats</local_name>
     <params>s</params>
     <category>IF97 (Water Properties)</category>
-    <description>Obtains Enthalpy, h [J/kg], values along the saturation curves as a function of Entropy, s [J/kg-K]. This is a unified function that covers the 4 saturation curve segments around the vapor dome, based on the value of s. This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+    <description>Obtains Enthalpy, h [kJ/kg], values along the saturation curves as a function of Entropy, s [kJ/kg-K]. This is a unified function that covers the 4 saturation curve segments around the vapor dome, based on the value of s. This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
     <name>h13</name>
     <local_name>if97_h13</local_name>
     <params>s</params>
     <category>IF97 (Water Properties)</category>
-    <description>Obtains Enthalpy [J/kg] values Region 1-3 boundary as a function of Entropy [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+    <description>Obtains Enthalpy [kJ/kg] values Region 1-3 boundary as a function of Entropy [kJ/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
     <name>h2ab</name>
     <local_name>if97_h2ab</local_name>
     <params>s</params>
     <category>IF97 (Water Properties)</category>
-    <description>Obtains Enthalpy [J/kg] values Region 2a-2b boundary (const. p = 4 [MPa]) as a function of Entropy [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+    <description>Obtains Enthalpy [kJ/kg] values Region 2a-2b boundary (const. p = 4 [MPa]) as a function of Entropy [kJ/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <!-- Below are the entries for if97 utility functions -->
   <function>
@@ -351,6 +351,13 @@
       <params>0</params>
       <category>IF97 (Water Properties)</category>
       <description>Returns the version of the IF97 implementation code. Takes a "dummy" parameter that can be (0).</description>
+  </function>
+  <function>
+      <name>xhs</name>
+      <local_name>if97_xhs</local_name>
+      <params>h, s</params>
+      <category>IF97 (Water Properties)</category>
+      <description>Returns the steam quality, x, as a function of mass enthalpy, h [kJ/kg], and mass entropy, s [kJ/kg-K].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
       <name>xph</name>
@@ -439,7 +446,7 @@
   </function>
   <!-- ************************************************************************************************************ -->
   <!-- Below are the entries for the basic if97 thermodynamic, unit-handling functions of T & P.                    -->
-  <!-- These unit-handling functions require the if97_Units.mcdx include worksheet                                  -->
+  <!-- These unit-handling functions require the if97_Units_IAPWS.mcdx include worksheet                                  -->
   <!-- ************************************************************************************************************ -->
   <function>
     <name>Basic T,p: Specific Volume</name>
@@ -523,11 +530,11 @@
     <local_name>Pr.tp</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Not an IF97 function, but calculates the dimensionless Prandtl number from (μ Cp/k).  Named after the German physicist Ludwig Prandtl, it is defined as the ratio of momentum diffusivity to thermal diffusivity.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Not an IF97 function, but calculates the dimensionless Prandtl number from (μ Cp/k) as a function of T [K] and p [MPa].  Named after the German physicist Ludwig Prandtl, it is defined as the ratio of momentum diffusivity to thermal diffusivity.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
   </function>
   <!-- ************************************************************************************************************ -->
   <!-- Below are the entries for the IF97 Saturation Curve as a functions of P or T.                                -->
-  <!-- These unit-handling functions require the if97_Units.mcdx include worksheet.                                 -->
+  <!-- These unit-handling functions require the if97_Units_IAPWS.mcdx include worksheet.                                 -->
   <!-- ************************************************************************************************************ -->
   <function>
     <name>Saturation Curve: Saturation Temperature</name>
@@ -545,7 +552,7 @@
   </function>
   <!-- ************************************************************************************************************ -->
   <!-- Below are the entries for the Saturated Vapor if97 thermodynamic, unit-handling functions of P.              -->
-  <!-- These unit-handling functions require the if97_Units.mcdx include worksheet.                                 -->
+  <!-- These unit-handling functions require the if97_Units_IAPWS.mcdx include worksheet.                                 -->
   <!-- ************************************************************************************************************ -->
   <function>
     <name>Saturation: Specific Volume (Vapor)</name>
@@ -633,7 +640,7 @@
   </function>
   <!-- ************************************************************************************************************ -->
   <!-- Below are the entries for the Saturated Liquid if97 thermodynamic, unit-handling functions of P.             -->
-  <!-- These unit-handling functions require the if97_Units.mcdx include worksheet.                                 -->
+  <!-- These unit-handling functions require the if97_Units_IAPWS.mcdx include worksheet.                                 -->
   <!-- ************************************************************************************************************ -->
   <function>
     <name>Saturation: Specific Volume (Liquid)</name>
@@ -721,7 +728,7 @@
   </function>
   <!-- ************************************************************************************************************ -->
   <!-- Below are the entries for the Two-Phase if97 thermodynamic, unit-handling functions.                         -->
-  <!-- These unit-handling functions require the if97_Units.mcdx include worksheet.                                 -->
+  <!-- These unit-handling functions require the if97_Units_IAPWS.mcdx include worksheet.                                 -->
   <!-- ************************************************************************************************************ -->
   <function>
     <name>Saturation 2-Phase: Density Difference, Δρ</name>
@@ -753,7 +760,7 @@
   </function>
   <!-- ************************************************************************************************************ -->
   <!-- Below are the entries for the Two-Phase Convenience Functions for Steam Quality.                             -->
-  <!-- These unit-handling functions require the if97_Units.mcdx include worksheet.                                 -->
+  <!-- These unit-handling functions require the if97_Units_IAPWS.mcdx include worksheet.                                 -->
   <!-- ************************************************************************************************************ -->
   <function>
       <name>Saturation 2-Phase: Quality (P,H)</name>
@@ -827,7 +834,7 @@
   </function>
   <!-- ********************************************************************** -->
   <!-- Below are the entries for the If97 thermodynamic constants with units. -->
-  <!-- These constants are defined in the if97_Units.mcdx include worksheet.  -->
+  <!-- These constants are defined in the if97_Units_IAPWS.mcdx include worksheet.  -->
   <!-- ********************************************************************** -->
   <function>
     <name>Constants: Molecular Weight</name>
@@ -1015,34 +1022,34 @@
     <local_name>H.max</local_name>
     <params>s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Obtains Enthalpy, h [J/kg], values along the Pmax and Tmax boundaries as a function of Entropy, s [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Obtains Enthalpy, h [kJ/kg], values along the Pmax and Tmax boundaries as a function of Entropy, s [kJ/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Aux. Min. Enthalpy (s)</name>
     <local_name>H.min</local_name>
     <params>s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Obtains Enthalpy, h [J/kg], values along the Pmin Boundary as a function of Entropy, s [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Obtains Enthalpy, h [kJ/kg], values along the Pmin Boundary as a function of Entropy, s [kJ/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Aux. Sat. Enthalpy (s)</name>
     <local_name>H.sat</local_name>
     <params>s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Obtains Enthalpy, h [J/kg], values along the saturation curves as a function of Entropy, s [J/kg-K]. This is a unified function that covers the 4 saturation curve segments around the vapor dome, based on the value of s. This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Obtains Enthalpy, h [kJ/kg], values along the saturation curves as a function of Entropy, s [kJ/kg-K]. This is a unified function that covers the 4 saturation curve segments around the vapor dome, based on the value of s. This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Aux. Enthalpy 1-3 (s)</name>
     <local_name>H.13</local_name>
     <params>s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Obtains Enthalpy [J/kg] values Region 1-3 boundary as a function of Entropy [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Obtains Enthalpy [kJ/kg] values Region 1-3 boundary as a function of Entropy [kJ/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Aux. Enthalpy 2a-2b (s)</name>
     <local_name>H.2ab</local_name>
     <params>s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Obtains Enthalpy [J/kg] values Region 2a-2b boundary (const. p = 4 [MPa]) as a function of Entropy [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Obtains Enthalpy [kJ/kg] values Region 2a-2b boundary (const. p = 4 [MPa]) as a function of Entropy [kJ/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
   </function>
 </FUNCTIONS>
