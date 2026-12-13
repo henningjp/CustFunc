@@ -23,7 +23,7 @@
     <local_name>if97_tcrit</local_name>
     <params>0</params>
     <category>IF97 (Water Properties)</category>
-    <description>Returns the saturated temperature [K] at the critial point. A dummy parameter must be provided (e.g. 0).</description>
+    <description>Returns the saturated temperature [K] at the critical point. A dummy parameter must be provided (e.g. 0).</description>
   </function>
   <function>
     <name>ttrip</name>
@@ -37,7 +37,7 @@
     <local_name>if97_pcrit</local_name>
     <params>0</params>
     <category>IF97 (Water Properties)</category>
-    <description>Calculates saturated pressure [Pa] at the critial point. A dummy parameter must be provided (e.g. 0).</description>
+    <description>Calculates saturated pressure [Pa] at the critical point. A dummy parameter must be provided (e.g. 0).</description>
   </function>
   <function>
     <name>ptrip</name>
@@ -205,7 +205,7 @@
   <function>
     <name>cvf</name>
     <local_name>if97_cvf</local_name>
-    <params>T,p</params>
+    <params>p</params>
     <category>IF97 (Water Properties)</category>
     <description>Calculates the saturated liquid isochoric specific heat [J/kg-K] as a function of pressure, p [Pa].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
@@ -236,21 +236,21 @@
       <local_name>if97_mutp</local_name>
       <params>T,p</params>
       <category>IF97 (Water Properties)</category>
-      <description>Calculates the viscosity [μPa-s] as a function of T [K] and p [Pa].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+      <description>Calculates the viscosity [Pa-s] as a function of T [K] and p [Pa].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
       <name>muf</name>
       <local_name>if97_muf</local_name>
       <params>p</params>
       <category>IF97 (Water Properties)</category>
-      <description>Calculates the saturated liquid viscosity [μPa-s] as a function of pressure, p [Pa].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+      <description>Calculates the saturated liquid viscosity [Pa-s] as a function of pressure, p [Pa].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
       <name>mug</name>
       <local_name>if97_mug</local_name>
       <params>p</params>
       <category>IF97 (Water Properties)</category>
-      <description>Calculates the saturated vapor viscosity [μPa-s] as a function of pressure, p [Pa].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+      <description>Calculates the saturated vapor viscosity [Pa-s] as a function of pressure, p [Pa].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
       <name>ktp</name>
@@ -272,6 +272,27 @@
       <params>p</params>
       <category>IF97 (Water Properties)</category>
       <description>Calculates the saturated vapor thermal conductivity [W/m-K] as a function of pressure, p [Pa].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+  </function>
+  <function>
+    <name>prtp</name>
+    <local_name>if97_prtp</local_name>
+    <params>T,p</params>
+    <category>IF97 (Water Properties)</category>
+    <description>Calculates the Prandtl number as a function of T [K] and p [Pa].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+  </function>
+  <function>
+    <name>prf</name>
+    <local_name>if97_prf</local_name>
+    <params>p</params>
+    <category>IF97 (Water Properties)</category>
+    <description>Calculates the saturated liquid Prandtl number as a function of p [Pa].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+  </function>
+  <function>
+    <name>prg</name>
+    <local_name>if97_prg</local_name>
+    <params>p</params>
+    <category>IF97 (Water Properties)</category>
+    <description>Calculates the saturated vapor Prandtl number as a function of p [Pa].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
       <name>sigma</name>
@@ -296,6 +317,48 @@
     <description>Calculates the temperature, T [K], as a function of p [Pa] and mass entropy, s, [J/kg-K].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
+    <name>sph</name>
+    <local_name>if97_sph</local_name>
+    <params>p,h</params>
+    <category>IF97 (Water Properties)</category>
+    <description>Calculates the mass entropy [J/kg-K] as a function of p [Pa] and enthalpy, h [J/kg].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+  </function>
+  <function>
+    <name>hps</name>
+    <local_name>if97_hps</local_name>
+    <params>p,s</params>
+    <category>IF97 (Water Properties)</category>
+    <description>Calculates the mass enthalpy [J/kg] as a function of p [Pa] and entropy, s [J/kg-K].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+  </function>
+  <function>
+    <name>rhoph</name>
+    <local_name>if97_rhoph</local_name>
+    <params>p,h</params>
+    <category>IF97 (Water Properties)</category>
+    <description>Calculates the mass density [kg/m^3] as a function of p [Pa] and enthalpy, h [J/kg].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+  </function>
+  <function>
+    <name>rhops</name>
+    <local_name>if97_rhops</local_name>
+    <params>p,s</params>
+    <category>IF97 (Water Properties)</category>
+    <description>Calculates the mass density [kg/m^3] as a function of p [Pa] and entropy, s [J/kg-K].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+  </function>
+  <function>
+    <name>regionph</name>
+    <local_name>if97_regionph</local_name>
+    <params>p,h</params>
+    <category>IF97 (Water Properties)</category>
+    <description>Returns the IF97 region number as a function of p [Pa] and enthalpy, h [J/kg].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+  </function>
+  <function>
+    <name>regionps</name>
+    <local_name>if97_regionps</local_name>
+    <params>p,s</params>
+    <category>IF97 (Water Properties)</category>
+    <description>Returns the IF97 region number as a function of p [Pa] and entropy, s [J/kg-K].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+  </function>
+  <function>
       <name>ths</name>
       <local_name>if97_ths</local_name>
       <params>h,s</params>
@@ -310,39 +373,53 @@
       <description>Calculates the pressure, p [Pa], as a function of mass enthalpy, h [J/kg], and mass entropy, s [J/kg-K].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
-    <name>hmax</name>
-    <local_name>if97_hmax</local_name>
+    <name>hmaxs</name>
+    <local_name>if97_hmaxs</local_name>
     <params>s</params>
     <category>IF97 (Water Properties)</category>
-    <description>Obtains Enthalpy, h [J/kg], values along the Pmax and Tmax boundaries as a function of Entropy, s [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+    <description>Obtains Enthalpy, h [J/kg], values along the Pmax and Tmax boundaries as a function of Entropy, s [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verification purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
-    <name>hmin</name>
-    <local_name>if97_hmin</local_name>
+    <name>hmins</name>
+    <local_name>if97_hmins</local_name>
     <params>s</params>
     <category>IF97 (Water Properties)</category>
-    <description>Obtains Enthalpy, h [J/kg], values along the Pmin Boundary as a function of Entropy, s [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+    <description>Obtains Enthalpy, h [J/kg], values along the Pmin Boundary as a function of Entropy, s [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verification purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
     <name>hsats</name>
     <local_name>if97_hsats</local_name>
     <params>s</params>
     <category>IF97 (Water Properties)</category>
-    <description>Obtains Enthalpy, h [J/kg], values along the saturation curves as a function of Entropy, s [J/kg-K]. This is a unified function that covers the 4 saturation curve segments around the vapor dome, based on the value of s. This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+    <description>Obtains Enthalpy, h [J/kg], values along the saturation curves as a function of Entropy, s [J/kg-K]. This is a unified function that covers the 4 saturation curve segments around the vapor dome, based on the value of s. This function is used internally for bounds checking of reverse functions without iteration, but is provided for verification purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
-    <name>h13</name>
-    <local_name>if97_h13</local_name>
+    <name>h13s</name>
+    <local_name>if97_h13s</local_name>
     <params>s</params>
     <category>IF97 (Water Properties)</category>
-    <description>Obtains Enthalpy [J/kg] values Region 1-3 boundary as a function of Entropy [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+    <description>Obtains Enthalpy [J/kg] values Region 1-3 boundary as a function of Entropy [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verification purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
     <name>h2ab</name>
     <local_name>if97_h2ab</local_name>
     <params>s</params>
     <category>IF97 (Water Properties)</category>
-    <description>Obtains Enthalpy [J/kg] values Region 2a-2b boundary (const. p = 4 [Pa]) as a function of Entropy [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+    <description>Obtains Enthalpy [J/kg] values Region 2a-2b boundary (const. p = 4 [MPa]) as a function of Entropy [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verification purposes.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+  </function>
+  <function>
+    <name>h2bc</name>
+    <local_name>if97_h2bc</local_name>
+    <params>p</params>
+    <category>IF97 (Water Properties)</category>
+    <description>Obtains Enthalpy [J/kg] along the Region 2b/2c boundary as a function of pressure, p [Pa].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+  </function>
+  <function>
+    <name>h3ab</name>
+    <local_name>if97_h3ab</local_name>
+    <params>p</params>
+    <category>IF97 (Water Properties)</category>
+    <description>Obtains Enthalpy [J/kg] along the Region 3a/3b boundary as a function of pressure, p [Pa].\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <!-- Below are the entries for if97 utility functions -->
   <function>
@@ -413,7 +490,7 @@
       <local_name>if97_upx</local_name>
       <params>p,x</params>
       <category>IF97 (Water Properties)</category>
-      <description>Returns the mass internal engergy, u [J/kg], as a function of pressure, p [Pa], and steam quality, x, within the vapor dome.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
+      <description>Returns the mass internal energy, u [J/kg], as a function of pressure, p [Pa], and steam quality, x, within the vapor dome.\nNOTE: Provide parameters without Mathcad units attached, but scaled to the units specified here.</description>
   </function>
   <function>
       <name>vpx</name>
@@ -433,8 +510,8 @@
   <!-- ************************************ IF97 Unit Handling Functions *************************************** -->
   <!-- ********************************************************************************************************* -->
   <!-- The functions below are categorized separate from the raw functions above and provide the unit handling   -->
-  <!-- wrapper functions within if97_Units.mcdx.  The first entry will include this units handling worksheet     -->
-  <!-- the worksheet at the current cursor location.                                                             -->
+  <!-- wrapper functions within if97_Units_SI.mcdx.  The first entry will include this units handling worksheet  -->
+  <!-- at the current cursor location.                                                                           -->
   <!-- ********************************************************************************************************* -->
   <function>
     <name>Add if97_Units_SI.mcdx Include File</name>
@@ -442,469 +519,469 @@
     <!-- If no path is provided in the filename below, CustFunc will look for it in <Mathcad Prime>"/Custom Functions/docs" -->
     <params>if97_Units_SI.mcdx</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Include worksheet if97_Units.mcdx from docs directory or shared area if path is provided in XML.\nThe worksheet MUST be included in order to use the remaining functions in this category.</description>
+    <description>Include worksheet `if97_Units_SI.mcdx` from `Custom Functions\docs` folder or another local or shared area, editing the appropriate IF97 XML file to provide this path.\nThe worksheet MUST be included in order to use the remaining functions in this category.</description>
   </function>
   <!-- ************************************************************************************************************ -->
   <!-- Below are the entries for the basic if97 thermodynamic, unit-handling functions of T & P.                    -->
-  <!-- These unit-handling functions require the if97_Units_SI.mcdx include worksheet                                  -->
+  <!-- These unit-handling functions require the if97_Units_SI.mcdx include worksheet                               -->
   <!-- ************************************************************************************************************ -->
   <function>
     <name>Basic T,p: Specific Volume</name>
     <local_name>v.tp</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the specific volume [m³/kg] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the specific volume [m³/kg] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Basic T,p: Density</name>
     <local_name>ρ.tp</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the mass density [kg/m³] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the mass density [kg/m³] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Basic T,p: Enthalpy</name>
     <local_name>h.tp</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the mass enthalpy [J/kg] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the mass enthalpy [J/kg] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Basic T,p: Internal Energy</name>
     <local_name>u.tp</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the mass internal energy [J/kg] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the mass internal energy [J/kg] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Basic T,p: Entropy</name>
     <local_name>s.tp</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the mass entropy [J/kg-K] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the mass entropy [J/kg-K] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Basic T,p: Specific Heat (Isobaric)</name>
     <local_name>C.ptp</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the isobaric specific heat [J/kg-K] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the isobaric specific heat [J/kg-K] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Basic T,p: Specific Heat (Isochoric)</name>
     <local_name>C.vtp</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the isochoric specific heat [J/kg-K] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the isochoric specific heat [J/kg-K] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Basic T,p: Speed of Sound</name>
     <local_name>w.tp</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the speed of sound [m/s] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the speed of sound [m/s] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Basic T,p: Viscosity (Dynamic)</name>
     <local_name>μ.tp</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the dynamic viscosity [μPa-s] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the dynamic viscosity [Pa-s] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Basic T,p: Viscosity (Kinematic)</name>
     <local_name>ν.tp</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the kinematic viscosity (μ/ρ) [m²/s] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the kinematic viscosity (μ/ρ) [m²/s] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Basic T,p: Thermal Conductivity</name>
     <local_name>k.tp</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the themal conductivity [W/m-K] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the thermal conductivity [W/m-K] as a function of T [K] and p [Pa].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Basic T,p: Prandtl Number</name>
     <local_name>Pr.tp</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Not an IF97 function, but calculates the dimensionless Prandtl number from (μ Cp/k) as a function of T [K] and p [Pa].  Named after the German physicist Ludwig Prandtl, it is defined as the ratio of momentum diffusivity to thermal diffusivity.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Not an IF97 function, but calculates the dimensionless Prandtl number from (μ Cp/k) as a function of T [K] and p [Pa].  Named after the German physicist Ludwig Prandtl, it is defined as the ratio of momentum diffusivity to thermal diffusivity.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <!-- ************************************************************************************************************ -->
   <!-- Below are the entries for the IF97 Saturation Curve as a functions of P or T.                                -->
-  <!-- These unit-handling functions require the if97_Units_SI.mcdx include worksheet.                                 -->
+  <!-- These unit-handling functions require the if97_Units_SI.mcdx include worksheet.                              -->
   <!-- ************************************************************************************************************ -->
   <function>
     <name>Saturation Curve: Saturation Temperature</name>
-    <local_name>Tsat</local_name>
+    <local_name>T.sat</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates saturated temperature [K] as a function of pressure, p [Pa] along the saturation curve between the triple and critical points.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates saturated temperature [K] as a function of pressure, p [Pa] along the saturation curve between the triple and critical points.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation Curve: Saturation Pressure</name>
-    <local_name>Psat</local_name>
+    <local_name>P.sat</local_name>
     <params>T</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates saturated pressure [Pa] as a function of temperature, T [K] along the saturation curve between the triple and critical points.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates saturated pressure [Pa] as a function of temperature, T [K] along the saturation curve between the triple and critical points.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <!-- ************************************************************************************************************ -->
   <!-- Below are the entries for the Saturated Vapor if97 thermodynamic, unit-handling functions of P.              -->
-  <!-- These unit-handling functions require the if97_Units_SI.mcdx include worksheet.                                 -->
+  <!-- These unit-handling functions require the if97_Units_SI.mcdx include worksheet.                              -->
   <!-- ************************************************************************************************************ -->
   <function>
     <name>Saturation: Specific Volume (Vapor)</name>
     <local_name>v.g</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated vapor specific volume [m³/kg] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated vapor specific volume [m³/kg] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Density (Vapor)</name>
     <local_name>ρ.g</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated vapor mass density [kg/m³] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated vapor mass density [kg/m³] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Enthalpy (Vapor)</name>
     <local_name>h.g</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated vapor mass enthalpy [J/kg] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated vapor mass enthalpy [J/kg] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Internal Energy (Vapor)</name>
     <local_name>u.g</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated vapor mass internal energy [J/kg] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated vapor mass internal energy [J/kg] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Entropy (Vapor)</name>
     <local_name>s.g</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated vapor mass entropy [J/kg-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated vapor mass entropy [J/kg-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Specific Heat [Isobaric] (Vapor)</name>
     <local_name>C.pg</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated vapor isobaric specific heat [J/kg-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated vapor isobaric specific heat [J/kg-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Specific Heat [Isochoric] (Vapor)</name>
     <local_name>C.vg</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated vapor isochoric specific heat [J/kg-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated vapor isochoric specific heat [J/kg-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Speed of Sound (Vapor)</name>
     <local_name>w.g</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated vapor speed of sound [m/s] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated vapor speed of sound [m/s] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Viscosity (Dynamic - Vapor)</name>
     <local_name>μ.g</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated vapor dynamic viscosity [μPa-s] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated vapor dynamic viscosity [Pa-s] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Viscosity (Kinematic - Vapor)</name>
     <local_name>ν.g</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated vapor kinematic viscosity (μ/ρ) [m²/s] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated vapor kinematic viscosity (μ/ρ) [m²/s] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Thermal Conductivity (Vapor)</name>
     <local_name>k.g</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated vapor themal conductivity [W/m-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated vapor thermal conductivity [W/m-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Prandtl Number (Vapor)</name>
     <local_name>Pr.g</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Not an IF97 function, but calculates the saturated vapor Prandtl number from (μ Cp/k) as a function of pressure, p [Pa].  Named after the German physicist Ludwig Prandtl, it is defined as the ratio of momentum diffusivity to thermal diffusivity.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Not an IF97 function, but calculates the saturated vapor Prandtl number from (μ Cp/k) as a function of pressure, p [Pa].  Named after the German physicist Ludwig Prandtl, it is defined as the ratio of momentum diffusivity to thermal diffusivity.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <!-- ************************************************************************************************************ -->
   <!-- Below are the entries for the Saturated Liquid if97 thermodynamic, unit-handling functions of P.             -->
-  <!-- These unit-handling functions require the if97_Units_SI.mcdx include worksheet.                                 -->
+  <!-- These unit-handling functions require the if97_Units_SI.mcdx include worksheet.                              -->
   <!-- ************************************************************************************************************ -->
   <function>
     <name>Saturation: Specific Volume (Liquid)</name>
     <local_name>v.f</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated liquid specific volume [m³/kg] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated liquid specific volume [m³/kg] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Density (Liquid)</name>
     <local_name>ρ.f</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated liquid mass density [kg/m³] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated liquid mass density [kg/m³] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Enthalpy (Liquid)</name>
     <local_name>h.f</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated liquid mass enthalpy [J/kg] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated liquid mass enthalpy [J/kg] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Internal Energy (Liquid)</name>
     <local_name>u.f</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated liquid mass internal energy [J/kg] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated liquid mass internal energy [J/kg] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Entropy (Liquid)</name>
     <local_name>s.f</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated liquid mass entropy [J/kg-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated liquid mass entropy [J/kg-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Specific Heat [Isobaric] (Liquid)</name>
     <local_name>C.pf</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated liquid isobaric specific heat [J/kg-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated liquid isobaric specific heat [J/kg-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Specific Heat [Isochoric] (Liquid)</name>
     <local_name>C.vf</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated liquid isochoric specific heat [J/kg-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated liquid isochoric specific heat [J/kg-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Speed of Sound (Liquid)</name>
     <local_name>w.f</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated liquid speed of sound [m/s] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated liquid speed of sound [m/s] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Viscosity (Dynamic - Liquid)</name>
     <local_name>μ.f</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated liquid dynamic viscosity [μPa-s] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated liquid dynamic viscosity [Pa-s] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Viscosity (Kinematic - Liquid)</name>
     <local_name>ν.f</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated liquid kinematic viscosity (μ/ρ) [m²/s] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated liquid kinematic viscosity (μ/ρ) [m²/s] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Thermal Conductivity (Liquid)</name>
     <local_name>k.f</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the saturated liquid themal conductivity [W/m-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the saturated liquid thermal conductivity [W/m-K] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation: Prandtl Number (Liquid)</name>
     <local_name>Pr.f</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Not an IF97 function, but calculates the saturated liquid Prandtl number from (μ Cp/k) as a function of pressure, p [Pa].  Named after the German physicist Ludwig Prandtl, it is defined as the ratio of momentum diffusivity to thermal diffusivity.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Not an IF97 function, but calculates the saturated liquid Prandtl number from (μ Cp/k) as a function of pressure, p [Pa].  Named after the German physicist Ludwig Prandtl, it is defined as the ratio of momentum diffusivity to thermal diffusivity.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <!-- ************************************************************************************************************ -->
   <!-- Below are the entries for the Two-Phase if97 thermodynamic, unit-handling functions.                         -->
-  <!-- These unit-handling functions require the if97_Units_SI.mcdx include worksheet.                                 -->
+  <!-- These unit-handling functions require the if97_Units_SI.mcdx include worksheet.                              -->
   <!-- ************************************************************************************************************ -->
   <function>
     <name>Saturation 2-Phase: Density Difference, Δρ</name>
     <local_name>Δρ</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the difference (Δρ) between the saturated liquid and saturated vapor mass density [kg/m³] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the difference (Δρ) between the saturated liquid and saturated vapor mass density [kg/m³] as a function of p [Pa] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
-    <name>Saturation 2-Phase: Heat of Vaoporization, Δh</name>
+    <name>Saturation 2-Phase: Heat of Vaporization, Δh</name>
     <local_name>Δh</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the difference (Δh) between the saturated vapor and saturated liquid mass enthalpy [J/kg] as a function of p [Pa] between the triple point and critical point. This is also known as the Heat of Vaporization, or the amount of heat required to boil 1 unit of liquid.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the difference (Δh) between the saturated vapor and saturated liquid mass enthalpy [J/kg] as a function of p [Pa] between the triple point and critical point. This is also known as the Heat of Vaporization, or the amount of heat required to boil 1 unit of liquid.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation 2-Phase: Surface Tension, σ</name>
     <local_name>σ</local_name>
     <params>T</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the surface tension (σ) [kg/s³] between the saturated liquid and saturated vapor as a function of T [K] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the surface tension (σ) [N/m] between the saturated liquid and saturated vapor as a function of T [K] between the triple point and critical point.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation 2-Phase: Morton Number, Mo</name>
     <local_name>Mo</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the dimensionles Morton Number (Mo) for saturated vapor bubbles in a continuous liquid as a function of p [Pa] between the triple point and critical point. The Morton number (Mo) is a dimensionless number used together with the Eötvös number or Bond number to characterize the shape of bubbles or drops moving in a surrounding fluid or continuous phase.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the dimensionless Morton Number (Mo) for saturated vapor bubbles in a continuous liquid as a function of p [Pa] between the triple point and critical point. The Morton number (Mo) is a dimensionless number used together with the Eötvös number or Bond number to characterize the shape of bubbles or drops moving in a surrounding fluid or continuous phase.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <!-- ************************************************************************************************************ -->
   <!-- Below are the entries for the Two-Phase Convenience Functions for Steam Quality.                             -->
-  <!-- These unit-handling functions require the if97_Units_SI.mcdx include worksheet.                                 -->
+  <!-- These unit-handling functions require the if97_Units_SI.mcdx include worksheet.                              -->
   <!-- ************************************************************************************************************ -->
   <function>
       <name>Saturation 2-Phase: Quality (P,H)</name>
       <local_name>X.ph</local_name>
       <params>p,h</params>
       <category>IF97 (Water Properties) w/ Units</category>
-      <description>This convenience function returns the steam quality, x, as a function of pressure, p [Pa], and mass enthalpy, h [J/kg].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+      <description>This convenience function returns the steam quality, x, as a function of pressure, p [Pa], and mass enthalpy, h [J/kg].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
       <name>Saturation 2-Phase: Quality (P,U)</name>
       <local_name>X.pu</local_name>
       <params>p,u</params>
       <category>IF97 (Water Properties) w/ Units</category>
-      <description>This convenience function returns the steam quality, x, as a function of pressure, p [Pa], and internal energy, u [J/kg].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+      <description>This convenience function returns the steam quality, x, as a function of pressure, p [Pa], and internal energy, u [J/kg].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
       <name>Saturation 2-Phase: Quality (P,S)</name>
       <local_name>X.ps</local_name>
       <params>p,s</params>
       <category>IF97 (Water Properties) w/ Units</category>
-      <description>This convenience function returns the steam quality, x, as a function of pressure, p [Pa], and mass entropy, s [J/kg-K].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+      <description>This convenience function returns the steam quality, x, as a function of pressure, p [Pa], and mass entropy, s [J/kg-K].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
       <name>Saturation 2-Phase: Quality (P,ρ)</name>
       <local_name>X.pρ</local_name>
       <params>p,ρ</params>
       <category>IF97 (Water Properties) w/ Units</category>
-      <description>This convenience function returns the steam quality, x, as a function of pressure, p [Pa], and mass density, ρ [kg/m³].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+      <description>This convenience function returns the steam quality, x, as a function of pressure, p [Pa], and mass density, ρ [kg/m³].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
       <name>Saturation 2-Phase: Quality (P,v)</name>
       <local_name>X.pv</local_name>
       <params>p,v</params>
       <category>IF97 (Water Properties) w/ Units</category>
-      <description>This convenience function returns the steam quality, x, as a function of pressure, p [Pa], and specific volumne, v [m³/kg].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+      <description>This convenience function returns the steam quality, x, as a function of pressure, p [Pa], and specific volume, v [m³/kg].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation 2-Phase: Enthalpy (P,X)</name>
     <local_name>h.px</local_name>
     <params>p,x</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>This convenience function returns the mass enthalpy, h [J/kg], as a function of pressure, p [Pa], and steam quality, x.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>This convenience function returns the mass enthalpy, h [J/kg], as a function of pressure, p [Pa], and steam quality, x.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation 2-Phase: Energy (P,X)</name>
     <local_name>u.px</local_name>
     <params>p,x</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>This convenience function returns the internal energy, u [J/kg], as a function of pressure, p [Pa], and steam quality, x.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>This convenience function returns the internal energy, u [J/kg], as a function of pressure, p [Pa], and steam quality, x.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation 2-Phase: Entropy (P,X)</name>
     <local_name>s.px</local_name>
     <params>p,x</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>This convenience function returns the mass entropy, s [J/kg-K], as a function of pressure, p [Pa], and steam quality, x.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>This convenience function returns the mass entropy, s [J/kg-K], as a function of pressure, p [Pa], and steam quality, x.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Saturation 2-Phase: Density (P,X)</name>
     <local_name>ρ.px</local_name>
     <params>p,x</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>This convenience function returns the mass density, ρ [kg/m³], as a function of pressure, p [Pa], and steam quality, x.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>This convenience function returns the mass density, ρ [kg/m³], as a function of pressure, p [Pa], and steam quality, x.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
       <name>Saturation 2-Phase: Volume (P,x)</name>
       <local_name>v.px</local_name>
       <params>p,x</params>
       <category>IF97 (Water Properties) w/ Units</category>
-      <description>This convenience function returns the specific volumne, v [m³/kg], as a function of pressure, p [Pa], and steam quality, x.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+      <description>This convenience function returns the specific volume, v [m³/kg], as a function of pressure, p [Pa], and steam quality, x.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
-  <!-- ********************************************************************** -->
-  <!-- Below are the entries for the If97 thermodynamic constants with units. -->
+  <!-- ************************************************************************* -->
+  <!-- Below are the entries for the If97 thermodynamic constants with units.    -->
   <!-- These constants are defined in the if97_Units_SI.mcdx include worksheet.  -->
-  <!-- ********************************************************************** -->
+  <!-- ************************************************************************* -->
   <function>
     <name>Constants: Molecular Weight</name>
     <local_name>MW.H2O</local_name>
     <params>const</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Returns molecular weight for water [gm/mol] or [kg/kmol] as defined in the "IAPWS Guideline on the Use of Fundamental Physical Constants and Basic Constants of Water, 2001".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Returns molecular weight for water [gm/mol] or [kg/kmol] as defined in the "IAPWS Guideline on the Use of Fundamental Physical Constants and Basic Constants of Water, 2001".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Constants: Ideal Gas, R (mass-based)</name>
     <local_name>R.g</local_name>
     <params>const</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Returns the mass-based Ideal Gas Constant for water [J/kg-K] as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Returns the mass-based Ideal Gas Constant for water [J/kg-K] as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Constants: Ideal Gas, R (mole-based)</name>
     <local_name>R.gm</local_name>
     <params>const</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Returns the mole-based Ideal Gas Constant for water [J/kmol-K] as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Returns the mole-based Ideal Gas Constant for water [J/kmol-K] as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Constants: Triple Point Temperature</name>
     <local_name>T.t</local_name>
     <params>const</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Returns the Temperature [K] at the triple point for water as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Returns the Temperature [K] at the triple point for water as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Constants: Triple Point Pressure</name>
     <local_name>P.t</local_name>
     <params>const</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Returns the Pressure [Pa] at the triple point for water as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Returns the Pressure [Pa] at the triple point for water as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Constants: Critical Temperature</name>
     <local_name>T.c</local_name>
     <params>const</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Returns the Temperature [K] at the critical point for water as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Returns the Temperature [K] at the critical point for water as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Constants: Critical Pressure</name>
     <local_name>P.c</local_name>
     <params>const</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Returns the Pressure [Pa] at the critical point for water as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Returns the Pressure [Pa] at the critical point for water as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Constants: Critical Density</name>
     <local_name>ρ.c</local_name>
     <params>const</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Returns the Density [kg/m³] at the critical point for water as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Returns the Density [kg/m³] at the critical point for water as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Constants: Maximum Temperature</name>
     <local_name>T.max</local_name>
     <params>const</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Returns the Maximum Temperature Limit [K] bounding regions 1-3 as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Returns the Maximum Temperature Limit [K] bounding regions 1-3 as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Constants: Maximum Pressure</name>
     <local_name>P.max</local_name>
     <params>const</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Returns the Maximum Pressure Limit [Pa] bounding regions 1-3 as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Returns the Maximum Pressure Limit [Pa] bounding regions 1-3 as defined in "IAPWS-IF97".\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <!-- ********************************************************************** -->
   <!-- Supplemental IF97 Functions - Provided for Verification Purposes.      -->
@@ -914,49 +991,49 @@
     <local_name>T.B</local_name>
     <params>p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates temperature, T [K] as a function of pressure, p [Pa] along the boundary between IF97 Regions 2 and 3.  Used for verification purposes.  (16.5192 Pa ≤ P ≤ 100 Pa).\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates temperature, T [K] as a function of pressure, p [Pa] along the boundary between IF97 Regions 2 and 3.  Used for verification purposes.  (16.529164e6 Pa ≤ P ≤ 100e6 Pa).\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Supplemental: R23 Boundary Pressure</name>
     <local_name>P.B</local_name>
     <params>T</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates pressure, p [Pa] as a function of temperature, T [K] along the boundary between IF97 Regions 2 and 3.  Used for verification purposes.  (623.15K ≤ T ≤ 863.15 K).\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates pressure, p [Pa] as a function of temperature, T [K] along the boundary between IF97 Regions 2 and 3.  Used for verification purposes.  (623.15K ≤ T ≤ 863.15 K).\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Supplemental: Thermal Expansion Coeff.</name>
     <local_name>β</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Not an IF97 function, but calculates the thermal expansion coefficient, β [1/K] as a function of temperature, T [K] and pressure, p [Pa]. Evaluated from density using -1/ρ*(dρ/dT) with Mathcad's derivative function.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Not an IF97 function, but calculates the thermal expansion coefficient, β [1/K] as a function of temperature, T [K] and pressure, p [Pa]. Evaluated from density using -1/ρ*(dρ/dT) with Mathcad's derivative function.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Supplemental: Isentropic Expansion Factor</name>
     <local_name>γ</local_name>
     <params>T,p</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Not an IF97 function, but calculates the dimensionless Isentropic Expansion Factor, γ as a function of temperature, T [K] and pressure, p [Pa] from the ratio of the isobaric to isochoric specific heats (Cp/Cv).\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Not an IF97 function, but calculates the dimensionless Isentropic Expansion Factor, γ as a function of temperature, T [K] and pressure, p [Pa] from the ratio of the isobaric to isochoric specific heats (Cp/Cv).\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Supplemental: Region Determination (p,h)</name>
-    <local_name>R</local_name>
+    <local_name>R.ph</local_name>
     <params>p,h</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Not an IF97 function, but determines the IF97 equation region (1-5) for input pressure, p [Pa], and enthalpy, h [J/kg]. Used for verification purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Not an IF97 function, but determines the IF97 equation region (1-4) for input pressure, p [Pa], and enthalpy, h [J/kg]. Used for verification purposes.\nNOTE: IAPWS-IF97 Backward equations for enthalpy/entropy are not valid in Region 5 and will throw an error.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Supplemental: Region Determination (p,s)</name>
-    <local_name>R</local_name>
+    <local_name>R.ps</local_name>
     <params>p,s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Not an IF97 function, but determines the IF97 equation region (1-5) for input pressure, p [Pa], and entropy, s [J/kg-K]. Used for verification purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Not an IF97 function, but determines the IF97 equation region (1-4) for input pressure, p [Pa], and entropy, s [J/kg-K]. Used for verification purposes.\nNOTE: IAPWS-IF97 Backward equations for enthalpy/entropy are not valid in Region 5 and will throw an error.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Supplemental: Viscosity (T,ρ)</name>
     <local_name>μ.tρ</local_name>
     <params>T,ρ</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the dynamic viscosity, μ [Pa-s] as a function of T [K] and ρ [kg/m³].  These are the actual inputs for the published IAPWS Viscosity equations.  While functions of temperature, T, and pressure, p, are provided here, they have to first calculate density from T and p before calling this function. This function is provided for direct verification purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the dynamic viscosity, μ [Pa-s] as a function of T [K] and ρ [kg/m³].  These are the actual inputs for the published IAPWS Viscosity equations.  While functions of temperature, T, and pressure, p, are provided here, they have to first calculate density from T and p before calling this function. This function is provided for direct verification purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <!-- ************************************************************************************************ -->
   <!-- Below are the unit aware, Reverse IF97 functions of (P,h), (P,s), or (h,s).                      -->
@@ -966,90 +1043,90 @@
     <local_name>T.ph</local_name>
     <params>p,h</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the temperature, T [K], as a function of pressure, p [Pa] and mass enthalpy, h [J/kg].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the temperature, T [K], as a function of pressure, p [Pa] and mass enthalpy, h [J/kg].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Temperature (p,s)</name>
     <local_name>T.ps</local_name>
     <params>p,s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the temperature, T [K], as a function of pressure, p [Pa], and mass entropy, s [J/kg-K].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the temperature, T [K], as a function of pressure, p [Pa], and mass entropy, s [J/kg-K].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
-    <name>Reverse: Density (p,s)</name>
+    <name>Reverse: Density (p,h)</name>
     <local_name>ρ.ph</local_name>
     <params>p,h</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates mass density, ρ [kg/m³], as a function of the pressure, p [Pa], and mass entropy, s [J/kg-K].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates mass density, ρ [kg/m³], as a function of the pressure, p [Pa], and mass enthalpy, h [J/kg].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
+  </function>
+  <function>
+    <name>Reverse: Density (p,s)</name>
+    <local_name>ρ.ps</local_name>
+    <params>p,s</params>
+    <category>IF97 (Water Properties) w/ Units</category>
+    <description>Calculates mass density, ρ [kg/m³], as a function of the pressure, p [Pa], and mass entropy, s [J/kg-K].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Entropy (p,h)</name>
-    <local_name>S.ph</local_name>
+    <local_name>s.ph</local_name>
     <params>p,h</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates mass entropy, s [J/kg-K], as a function of the pressure, p [Pa], and mass enthalpy, h [J/kg].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates mass entropy, s [J/kg-K], as a function of the pressure, p [Pa], and mass enthalpy, h [J/kg].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Temperature (h,s)</name>
     <local_name>T.hs</local_name>
     <params>h,s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the temperature, T [K], as a function of mass enthalpy, h [J/kg], and mass entropy, s [J/kg-K].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the temperature, T [K], as a function of mass enthalpy, h [J/kg], and mass entropy, s [J/kg-K].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Pressure (h,s)</name>
     <local_name>P.hs</local_name>
     <params>h,s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates the pressure, p [Pa], as a function of mass enthalpy, h [J/kg], and mass entropy, s [J/kg-K].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates the pressure, p [Pa], as a function of mass enthalpy, h [J/kg], and mass entropy, s [J/kg-K].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Enthalpy (p,s)</name>
-    <local_name>T.ph</local_name>
-    <params>p,h</params>
+    <local_name>h.ps</local_name>
+    <params>p,s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates mass enthalpy, h [J/kg], as a function of the pressure, p [Pa], and mass entropy, s [J/kg-K].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
-  </function>
-  <function>
-    <name>Reverse: Entropy (p,h)</name>
-    <local_name>S.ph</local_name>
-    <params>p,h</params>
-    <category>IF97 (Water Properties) w/ Units</category>
-    <description>Calculates mass entropy, s [J/kg-K], as a function of the pressure, p [Pa], and mass enthalpy, h [J/kg].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Calculates mass enthalpy, h [J/kg], as a function of the pressure, p [Pa], and mass entropy, s [J/kg-K].\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Aux. Max. Enthalpy (s)</name>
-    <local_name>H.max</local_name>
+    <local_name>h.max</local_name>
     <params>s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Obtains Enthalpy, h [J/kg], values along the Pmax and Tmax boundaries as a function of Entropy, s [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Obtains Enthalpy, h [J/kg], values along the Pmax and Tmax boundaries as a function of Entropy, s [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verification purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Aux. Min. Enthalpy (s)</name>
-    <local_name>H.min</local_name>
+    <local_name>h.min</local_name>
     <params>s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Obtains Enthalpy, h [J/kg], values along the Pmin Boundary as a function of Entropy, s [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Obtains Enthalpy, h [J/kg], values along the Pmin Boundary as a function of Entropy, s [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verification purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Aux. Sat. Enthalpy (s)</name>
-    <local_name>H.sat</local_name>
+    <local_name>h.sat</local_name>
     <params>s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Obtains Enthalpy, h [J/kg], values along the saturation curves as a function of Entropy, s [J/kg-K]. This is a unified function that covers the 4 saturation curve segments around the vapor dome, based on the value of s. This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Obtains Enthalpy, h [J/kg], values along the saturation curves as a function of Entropy, s [J/kg-K]. This is a unified function that covers the 4 saturation curve segments around the vapor dome, based on the value of s. This function is used internally for bounds checking of reverse functions without iteration, but is provided for verification purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Aux. Enthalpy 1-3 (s)</name>
-    <local_name>H.13</local_name>
+    <local_name>h.13</local_name>
     <params>s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Obtains Enthalpy [J/kg] values Region 1-3 boundary as a function of Entropy [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Obtains Enthalpy [J/kg] values Region 1-3 boundary as a function of Entropy [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verification purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
   <function>
     <name>Reverse: Aux. Enthalpy 2a-2b (s)</name>
-    <local_name>H.2ab</local_name>
+    <local_name>h.2ab</local_name>
     <params>s</params>
     <category>IF97 (Water Properties) w/ Units</category>
-    <description>Obtains Enthalpy [J/kg] values Region 2a-2b boundary (const. p = 4 [Pa]) as a function of Entropy [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verificastion purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units.mcdx".</description>
+    <description>Obtains Enthalpy [J/kg] values Region 2a-2b boundary (const. p = 4 [MPa]) as a function of Entropy [J/kg-K].  This function is used internally for bounds checking of reverse functions without iteration, but is provided for verification purposes.\nNOTE: Mathcad units handling on inputs and return value - included in "if97_Units_SI.mcdx".</description>
   </function>
 </FUNCTIONS>
